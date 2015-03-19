@@ -12,3 +12,4 @@ I'm happy to thank the creators of the following software, used in BranchMaster:
 * **apache-commons-exec** - Executing command line commands without tears
 * **BareBonesBrowserLaunch** - For conveniently starting a browser, cross platform
 * **CommandLineParser** - For handling command line input
+* **SpinKit** - Great looking spinner
